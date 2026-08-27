@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://xosomiennam.cx/">
-  <img src="https://xosomiennam.cx/api/media/file/logo-xo-so-mien-nam.png" alt="Xổ Số Miền Nam" width="220">
+  <img src="https://xosomiennam.cx/media/file/logo-xo-so-mien-nam.png" alt="Xổ Số Miền Nam" width="220">
 </a>
 
 # Xổ Số Miền Nam - XSMN Hôm Nay
